@@ -1,0 +1,6 @@
+{
+  "name": "NULL:2027 — The Rebirth Protocol",
+  "description": "An interactive real-time procedural WebGL audiovisual artwork celebrating the collapse of an ancient cosmos and the emergence of 2027 through seven celestial forces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
